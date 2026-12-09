@@ -15,7 +15,7 @@ defineModule(sim, list(
   timeunit = "year",
   citation = list("citation.bib"),
   documentation = deparse(list("README.md", "Ontario_preamble.Rmd")),
-  reqdPkgs = list("archive", "geodata", "httr", "raster", "rgeos", "reproducible", "sf", "sp",
+  reqdPkgs = list("quickPlot", "archive", "geodata", "httr", "raster", "rgeos", "reproducible", "sf", "sp",
                   "PredictiveEcology/reproducible@development (>= 1.2.8.9033)",
                   "PredictiveEcology/LandR@development (>= 1.1.0.9020)"),
   parameters = rbind(
